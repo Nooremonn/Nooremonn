@@ -2,7 +2,7 @@
 <h3 align="center">A very tired comp sci student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Mern+Stack+Developer;Computer+Vision+Engineer;Visual+Designer;&center=true&width=500&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Mern+Stack+Developer;Visual+Designer;&center=true&width=500&height=45">
 </p>
 
 ---

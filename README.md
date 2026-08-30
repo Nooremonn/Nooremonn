@@ -2,16 +2,16 @@
 <h3 align="center">A very tired comp sci student</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Mern+Stack+Developer;Visual+Designer;&center=true&width=500&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Mern+Stack+Developer;Visual+Designer;AI+Engineer+in+the+making;&center=true&width=500&height=45">
 </p>
 
 ---
 
 ## 🌸 About Me
 
-- 🎓 Student at **FAST NUCES**
-- 🌱 Exploring **Gen AI**
-- 👨‍💻 Currently working on my portfolio website stay tuned hehe
+- 🎓 Comp Sci @ **FAST NUCES**
+- 👨‍💻 Currently a senior student
+- Learning AI on my own
 - 📫 Reach me at **choudharynoorulain@gmail.com**
 
 ---

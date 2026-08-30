@@ -1,4 +1,4 @@
-<h1 align="center">Hello peeps 💗, I'm Noorulain</h1>
+<h1 align="center">Hello there 💗, I'm Noorulain</h1>
 <h3 align="center">A very tired comp sci student</h3>
 
 <p align="center">
